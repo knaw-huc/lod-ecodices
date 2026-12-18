@@ -1,4 +1,4 @@
-#Ow02: In which region/period are the manuscript with owner marks created?
+#Al02: In which region/period are the manuscript with owner marks created?
 
 PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
 PREFIX lrm: <http://iflastandards.info/ns/lrm/lrmoo/>
@@ -6,7 +6,6 @@ PREFIX tex: <http://www.cidoc-crm.org/extensions/crmtex/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX bf: <http://id.loc.gov/ontologies/bibframe/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 
 # Ownership mark = person named in the manuscript ("Named in manuscript") as Owner or
 # Dedicatee, in a colophon (role in bf:role, status in crm:P2_has_type) or in the hand
